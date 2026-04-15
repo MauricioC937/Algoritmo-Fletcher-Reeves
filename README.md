@@ -1,2 +1,2 @@
 # Algoritmo-Fletcher-Reeves
-Método de gradiente conjugado no lineal
+Implementación del método de Fletcher-Reeves. Comparación con métodos como descenso del gradiente y BFGS mediante funciones test.
